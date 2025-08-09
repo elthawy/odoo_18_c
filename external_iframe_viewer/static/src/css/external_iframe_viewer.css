@@ -1,0 +1,112 @@
+/* تنسيقات لتحسين مظهر الـ iframe */
+.o_form_view .o_form_sheet_bg .o_form_sheet {
+    max-width: 100% !important;
+    padding: 0 !important;
+    margin: 0 !important;
+    overflow: visible !important;
+}
+
+.o_form_view .o_form_sheet {
+    min-height: 100vh !important;
+}
+
+/* تنسيقات العنوان والحقول */
+.oe_title {
+    padding: 16px;
+    background: #fff;
+    border-bottom: 1px solid #e0e0e0;
+    position: relative;
+    z-index: 1001;
+}
+
+.group {
+    padding: 16px;
+    background: #fff;
+    border-bottom: 1px solid #e0e0e0;
+    position: relative;
+    z-index: 1001;
+}
+
+/* تنسيقات زر فتح كامل الشاشة */
+.oe_button_box {
+    padding: 8px 16px;
+    background: #fff;
+    border-bottom: 1px solid #e0e0e0;
+    position: relative;
+    z-index: 1001;
+}
+
+/* مساحة الفيديو */
+.video-container {
+    margin-top: 20px;
+    height: calc(100vh - 300px);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #f8f9fa;
+    overflow: auto;
+}
+
+/* تنسيقات التنبيهات */
+.alert.alert-info {
+    background-color: #e7f4fe;
+    border-color: #b8e2fb;
+    color: #0c5460;
+    padding: 20px;
+    border-radius: 4px;
+    max-width: 500px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+/* إصلاحات لواجهة Odoo */
+.o_form_view .o_form_statusbar {
+    position: relative;
+    z-index: 1001;
+}
+
+/* شريط التمرير */
+.video-container::-webkit-scrollbar {
+    width: 12px;
+    height: 12px;
+}
+
+.video-container::-webkit-scrollbar-track {
+    background: #f1f1f1;
+    border-radius: 10px;
+}
+
+.video-container::-webkit-scrollbar-thumb {
+    background: #888;
+    border-radius: 10px;
+}
+
+.video-container::-webkit-scrollbar-thumb:hover {
+    background: #555;
+}
+
+/* تنسيقات الـ iframe */
+.video-container iframe {
+    width: 90%;
+    height: 90%;
+    border: 1px solid #ddd;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    background: #fff;
+}
+
+/* رسالة عدم وجود رابط */
+.no-link-message {
+    padding: 40px 20px;
+    text-align: center;
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+/* تحسينات للشكل العام */
+.o_form_view .o_field_html {
+    padding: 0 !important;
+    margin: 0 !important;
+}
+
+
+

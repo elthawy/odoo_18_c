@@ -1,0 +1,2 @@
+id,name,model_id:id,group_id:id,perm_read,perm_write,perm_create,perm_unlink
+access_external_iframe_link,access_external_iframe_link,model_external_iframe_link,base.group_system,1,1,1,1

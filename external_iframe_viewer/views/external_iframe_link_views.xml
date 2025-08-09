@@ -1,0 +1,59 @@
+<odoo>
+    <!-- Tree View -->
+    <record id="view_external_iframe_link_tree" model="ir.ui.view">
+        <field name="name">external.iframe.link.tree</field>
+        <field name="model">external.iframe.link</field>
+        <field name="arch" type="xml">
+            <list>
+                <field name="name"/>
+                <field name="url" widget="url"/>
+                <field name="active" widget="boolean_toggle"/>
+            </list>
+        </field>
+    </record>
+
+    <!-- Form View -->
+    <record id="view_external_iframe_link_form" model="ir.ui.view">
+        <field name="name">external.iframe.link.form</field>
+        <field name="model">external.iframe.link</field>
+        <field name="arch" type="xml">
+            <form>
+                <sheet>
+                    <div class="oe_button_box" name="button_box">
+                        <button name="action_open_fullscreen" type="object"
+                                string="فتح كامل الشاشة" class="oe_stat_button" icon="fa-window-maximize"/>
+
+                        <button name="action_create" type="object" string=" SAVE " class="oe_stat_button mi-2"
+                                icon="fa-plus-circle"/>
+
+                    </div>
+
+                    <div class="oe_title">
+                        <h1><field name="name" placeholder="أدخل اسم الرابط"/></h1>
+                    </div>
+
+                    <group>
+                        <field name="url" placeholder="https://example.com"/>
+                        <field name="active"/>
+                    </group>
+
+                    <!-- مساحة الفيديو المعدلة -->
+                    <field name="iframe_html" widget="html"/>
+                </sheet>
+            </form>
+        </field>
+    </record>
+
+    <!-- Actions & Menus -->
+    <record id="action_external_iframe_link" model="ir.actions.act_window">
+        <field name="name">عرض الروابط في iframe</field>
+        <field name="res_model">external.iframe.link</field>
+        <field name="view_mode">list,form</field>
+        <field name="context">{'form_view_initial_mode': 'edit'}</field>
+    </record>
+
+    <menuitem id="menu_external_iframe_root" name="الروابط الخارجية"
+              web_icon="external_iframe_viewer,static/description/icon.png" sequence="10"/>
+    <menuitem id="menu_external_iframe_link" name="عرض الروابط"
+              parent="menu_external_iframe_root" action="action_external_iframe_link"/>
+</odoo>
